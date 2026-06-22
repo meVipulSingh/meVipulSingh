@@ -13,7 +13,7 @@ I'm a Cloud & DevOps enthusiast with hands-on experience in cloud infrastructure
 
 - 🌱 Currently diving deep into **DevOps, Cloud Computing, and Python**
 - 👯 Looking to collaborate on **cloud-native and DevOps projects**
-- 📫 Reach me at **vipul@example.com**
+- 📫 Reach me at **singvipul9798@gmail.com**
 
 ---
 
