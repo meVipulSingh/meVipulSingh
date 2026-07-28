@@ -2,7 +2,7 @@
 <h3 align="center">Cloud & DevOps Engineer | Automating Infrastructure | Building Scalable Solutions</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=meVipulSingh&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=vipulsingh03&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
 ---
